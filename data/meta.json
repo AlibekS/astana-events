@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T20:06:57+05:00",
- "count": 140,
+ "updated_at": "2026-12-12T14:35:13+05:00",
+ "count": 141,
  "sources": {
   "ticketon": {
    "ok": false,
@@ -9,12 +9,12 @@
   },
   "sxodim": {
    "ok": true,
-   "count": 140,
-   "seconds": 29.9
+   "count": 141,
+   "seconds": 25.9
   }
  },
  "window": {
-  "start": "2026-12-11",
-  "end": "2026-12-25"
+  "start": "2026-12-12",
+  "end": "2026-12-26"
  }
 }
