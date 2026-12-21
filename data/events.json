@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:37:14+05:00",
+ "updated_at": "2026-12-21T20:21:15+05:00",
  "city": "Астана",
  "window": {
   "start": "2026-12-21",
@@ -291,28 +291,6 @@
    "short_description": "На выставке картины Фриды Кало предстанут в масштабных проекциях в сопровождении музыки. Мультимедийный формат позволит по-новому рассмотреть детали её произведений и познакомиться с историей жизни художницы.",
    "image_small": "https://sxodim.com/uploads/posts/2026/12/02/optimized/aea0d6ec205524dfc360b4114deba37b_352x198-q-85.jpg",
    "image_thumb": "https://sxodim.com/uploads/posts/2026/12/02/optimized/aea0d6ec205524dfc360b4114deba37b_80x80-q-85.jpg"
-  },
-  {
-   "id": "sx_75626",
-   "title": "Антипонедельник Standup (Stand Up Bar «Pozitiv»)",
-   "category": "events",
-   "category_label": "Шоу, стендап и ивенты",
-   "date": "2026-12-21",
-   "end_date": null,
-   "time": "20:00",
-   "venue": "Бар Pozitiv",
-   "address": "ул. Габдуллина, 18",
-   "price_from": 2000,
-   "price_label": "от 2 000 ₸",
-   "is_free": false,
-   "image_url": "https://sxodim.com/uploads/posts/2026/09/10/optimized/91cbfca6e437f18b4bb30a0f3dde23af_760x427-q-85.jpg",
-   "image_large": "https://sxodim.com/uploads/posts/2026/09/10/optimized/91cbfca6e437f18b4bb30a0f3dde23af_1400x790-q-85.jpg",
-   "source_url": "https://sxodim.com/astana/event/antiponedelnik-standup-stand-up-bar-pozitiv",
-   "ticket_url": "https://sxodim.com/astana/meropriyatiya-v-stendap-bare-pozitiv/antiponedelnik-standup-stand-up-bar-pozitiv/tickets",
-   "source_name": "Sxodim",
-   "short_description": "Stand up bаr «Pozitiv», приглашает в антипонедельник!",
-   "image_small": "https://sxodim.com/uploads/posts/2026/09/10/optimized/91cbfca6e437f18b4bb30a0f3dde23af_352x198-q-85.jpg",
-   "image_thumb": "https://sxodim.com/uploads/posts/2026/09/10/optimized/91cbfca6e437f18b4bb30a0f3dde23af_80x80-q-85.jpg"
   },
   {
    "id": "sx_71410",
@@ -909,6 +887,28 @@
    "image_thumb": "https://sxodim.com/uploads/posts/2026/12/02/optimized/aea0d6ec205524dfc360b4114deba37b_80x80-q-85.jpg"
   },
   {
+   "id": "sx_78555",
+   "title": "Киноклуб: «If I Had Legs I’d kick You» (fully eng., 2025)",
+   "category": "events",
+   "category_label": "Шоу, стендап и ивенты",
+   "date": "2026-12-25",
+   "end_date": null,
+   "time": "19:00",
+   "venue": "Kulimde",
+   "address": "ул. Акмешит, 7 (вход со двора)",
+   "price_from": 3000,
+   "price_label": "от 3 000 ₸",
+   "is_free": false,
+   "image_url": "https://sxodim.com/uploads/posts/2026/12/21/optimized/b064748b525c50e0ec318f07390e34ae_760x427-q-85.jpg",
+   "image_large": "https://sxodim.com/uploads/posts/2026/12/21/optimized/b064748b525c50e0ec318f07390e34ae_1400x790-q-85.jpg",
+   "source_url": "https://sxodim.com/astana/event/kinoklub-if-i-had-legs-i-d-kick-you-fully-eng-2025",
+   "ticket_url": "https://sxodim.com/astana/screening/kinoklub-if-i-had-legs-i-d-kick-you-fully-eng-2025/tickets",
+   "source_name": "Sxodim",
+   "short_description": "Просмотр и обсуждение «If I Had Legs I’d Kick You» Мэри Бронштейн — черной комедии, абсурда и радикального хоррора о материнстве.",
+   "image_small": "https://sxodim.com/uploads/posts/2026/12/21/optimized/b064748b525c50e0ec318f07390e34ae_352x198-q-85.jpg",
+   "image_thumb": "https://sxodim.com/uploads/posts/2026/12/21/optimized/b064748b525c50e0ec318f07390e34ae_80x80-q-85.jpg"
+  },
+  {
    "id": "sx_78308_20261225",
    "title": "Киноужин с мультфильмом «Гринч» от VkusKino",
    "category": "events",
@@ -1149,6 +1149,28 @@
    "short_description": "Если вы в своём сознании настолько преисполнились, что помните наизусть любимые мемы вплоть до details, то эта игра для вас. Спросим про легендарные приколы разных лет и попробуем вас расмешнить!",
    "image_small": "https://sxodim.com/images/sxodim_og.png",
    "image_thumb": "https://sxodim.com/images/sxodim_og.png"
+  },
+  {
+   "id": "sx_78554",
+   "title": "Киноклуб: «Форс-Мажор» (2014)",
+   "category": "events",
+   "category_label": "Шоу, стендап и ивенты",
+   "date": "2026-12-26",
+   "end_date": null,
+   "time": "18:00",
+   "venue": "",
+   "address": "1.5 idea art gallery, мкр Самал, 9",
+   "price_from": 3000,
+   "price_label": "от 3 000 ₸",
+   "is_free": false,
+   "image_url": "https://sxodim.com/uploads/posts/2026/12/21/optimized/52d69b7f118137898dd715275d042958_760x427-q-85.jpg",
+   "image_large": "https://sxodim.com/uploads/posts/2026/12/21/optimized/52d69b7f118137898dd715275d042958_1400x790-q-85.jpg",
+   "source_url": "https://sxodim.com/astana/event/kinoklub-fors-mazhor-2014",
+   "ticket_url": "https://sxodim.com/astana/screening/kinoklub-fors-mazhor-2014/tickets",
+   "source_name": "Sxodim",
+   "short_description": "Просмотр и обсуждение фильма «Форс-мажор» — блестящей сатирической драмы Рубена Эстлунда о том, как один секундный проявленный инстинкт самосохранения запускает мучительный распад семьи.",
+   "image_small": "https://sxodim.com/uploads/posts/2026/12/21/optimized/52d69b7f118137898dd715275d042958_352x198-q-85.jpg",
+   "image_thumb": "https://sxodim.com/uploads/posts/2026/12/21/optimized/52d69b7f118137898dd715275d042958_80x80-q-85.jpg"
   },
   {
    "id": "sx_78385",
